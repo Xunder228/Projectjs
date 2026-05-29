@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;700&display=swap" rel="stylesheet">
+    <title>Система запису на прийом до лікаря</title>
+    <link rel="icon" type="image/jpg" href="images/logo2.jpg">
+
+</head>
+
+<body>
+    <header class="header">
+        <img class="image" src="images/logo.jpg" alt="Логотип">
+        <div class="header-auth">
+            <a href="#" class="btn-auth" id="login-btn">Вхід</a>
+            <div id="visit-modal" class="modal">
+                <div class="modal-content">
+                    <h2>Створити візит</h2>
+                    <select id="visit-description" class="modal-input">
+                        <option id="kard" value="Кардіолог">Кардіолог</option>
+                        <option id="stom" value="Стоматолог">Стоматолог</option>
+                        <option id="tera" value="Терапевт">Терапевт</option>
+                    </select>
+                    <div id="options">
+                        <div id="options1"></div>
+                    </div>
+                    <button id="create-visit-submit" class="submit-btn">Створити</button>
+                    <button id="close-visit-modal" class="close-visit-modal">Закрити</button>
+                </div>
+            </div>
+            <a href="#" class="btn-auth" id="create-visit-btn" style="display: none;">Створити візит</a>
+        </div>
+    </header>
+
+    <form class="filter-form">
+        <div class="form-group flex-search">
+            <input type="text" id="search-input" placeholder="Пошук за заголовком або вмістом...">
+        </div>
+
+        <div class="form-group">
+            <select id="status-select">
+                <option value="">Будь-який статус</option>
+                <option value="Open">Open</option>
+                <option value="Done">Done</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <select id="priority-select">
+                <option value="">Будь-яка терміновість</option>
+                <option value="Звичайна" class="opt-high">Звичайна</option>
+                <option value="Пріоритетна" class="opt-normal">Пріоритетна</option>
+                <option value="Невідкладна" class="opt-low">Невідкладна</option>
+            </select>
+        </div>
+    </form>
+    <div id="visits-list" class="visits-container">
+    </div>
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <h2>Вхід</h2>
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="password" placeholder="Пароль">
+
+            <button id="submit-login">Увійти</button>
+        </div>
+    </div>
+
+    <div id="modal-more" class="modal-more">
+    </div>
+
+    <div id="edit-modal" class="modal">
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
